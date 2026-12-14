@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Custom Reporting & Analytics](https://deel.com)**  
-
-  Global HR and payroll reporting suite enabling distributed teams to build custom cross-country headcount, contractor spend, payroll tax, and compliance reports.
-
-
-
-- **[Visier](https://visier.com)**  
-
-  Enterprise People Analytics platform offering pre-built workforce intelligence models for attrition prediction, span-of-control analysis, DEIB metrics, and workforce planning.
-
-
-
-- **[ChartHop](https://charthop.com)**  
-
-  Dynamic org-chart and people operations platform uniting custom workforce reporting, headcount scenario modeling, compensation bands, and engagement analytics.
-
-
-
-- **[Google Looker](https://google.com)**  
-
-  Enterprise semantic modeling (LookML) and BI platform ensuring governed, consistent people metrics (`Attrition Rate`, `Offer Acceptance`, `Compa-Ratio`) across automated HR dashboards.
-
-
-
-- **[Microsoft Power BI](https://microsoft.com)**  
-
-  Enterprise business intelligence and interactive data modeling suite widely used by People Ops teams for custom DAX headcount waterfalls, tenure cohorts, and HRIS drill-downs.
-
-
-
-- **[Tableau (Salesforce)](https://tableau.com)**  
-
-  Visual analytics platform enabling HR analysts to explore multi-dimensional workforce demographics, recruiting funnels, and geographic talent distributions.
-
-
-
-- **[Sigma Computing](https://sigmacomputing.com)**  
-
-  Cloud-native spreadsheet-interface BI platform allowing People Ops and Finance teams to query live cloud data warehouses for headcount and payroll variance reporting.
-
-
-
-- **[Domo](https://domo.com)**  
-
-  Cloud business intelligence and data integration platform featuring 1,000+ connectors to unify HRIS, ATS, and survey data into executive workforce scorecards.
-
-
-
-- **[Mode (by ThoughtSpot)](https://mode.com)**  
-
-  Collaborative SQL, Python, R, and visual BI workspace favored by People Analytics teams for deep statistical retention modeling and interactive workforce reports.
-
-
-
-- **[Metabase Cloud](https://metabase.com)**  
-
-  Hosted self-service business intelligence platform allowing HR and department leads to ask questions of workforce databases, build custom dashboards, and schedule Slack/email digests.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Deel Custom Reporting & Analytics](https://deel.com)** | Global HR and payroll reporting suite enabling distributed teams to build custom cross-country headcount, contractor spend, payroll tax, and compliance reports. | $5/employee/mo (advanced HRIS); $29/employee/mo (Global Payroll); $49/contractor/mo (Contractor Management) | **Free forever (Deel HR):** Up to 200 employees for basic worker profiles, time-off/time tracking, and org reporting. No self-serve free trial for paid tiers. |
+| **[Visier](https://visier.com)** | Enterprise People Analytics platform offering pre-built workforce intelligence models for attrition prediction, span-of-control analysis, DEIB metrics, and workforce planning. | Quote-based enterprise pricing (varies by employee headcount and modules; no public flat rate) | **30-day free trial / sandbox:** Time-limited trial environment for Visier People with sample or connected data; no credit card required. No permanent free tier. |
+| **[ChartHop](https://charthop.com)** | Dynamic org-chart and people operations platform uniting custom workforce reporting, headcount scenario modeling, compensation bands, and engagement analytics. | ~$2–$5/employee/mo (Basic baseline); ~$6–$18+/employee/mo (multi-module, often ~$9,000/yr minimum) | **14-day free trial:** Available for entry-level Basic features (live org chart, dashboards, basic integrations). No permanent free tier. |
+| **[Google Looker](https://google.com)** | Enterprise semantic modeling (LookML) and BI platform ensuring governed, consistent people metrics (`Attrition Rate`, `Offer Acceptance`, `Compa-Ratio`) across automated HR dashboards. | Quote-based platform fee + user licenses (Looker Studio Pro starts at $9/user/project/mo) | **30-day free trial:** Available for Looker (Google Cloud core) instances. *(Looker Studio is free forever for unlimited reports using native Google connectors).* |
+| **[Microsoft Power BI](https://microsoft.com)** | Enterprise business intelligence and interactive data modeling suite widely used by People Ops teams for custom DAX headcount waterfalls, tenure cohorts, and HRIS drill-downs. | $14/user/mo (Power BI Pro, billed annually); $24/user/mo (Premium Per User) | **Free forever (Power BI Free / Desktop):** Individual authoring and local/personal "My Workspace" only; no sharing or publishing to organizational workspaces. |
+| **[Tableau (Salesforce)](https://tableau.com)** | Visual analytics platform enabling HR analysts to explore multi-dimensional workforce demographics, recruiting funnels, and geographic talent distributions. | $15/user/mo (Viewer), $42/user/mo (Explorer), $75/user/mo (Creator, at least 1 required; billed annually) | **14-day free trial** for Tableau Cloud. **Free forever (Tableau Public):** All saved visualizations are published publicly to the web (not for private data). |
+| **[Sigma Computing](https://sigmacomputing.com)** | Cloud-native spreadsheet-interface BI platform allowing People Ops and Finance teams to query live cloud data warehouses for headcount and payroll variance reporting. | ~$300/mo estimated small-team entry; ~$2,000/user/yr (Build) or ~$150,000/yr+ enterprise platform | **7-day free trial** via website (up to **14 days / 5 users** via AWS Marketplace) with sample data or your own cloud warehouse. No permanent free tier. |
+| **[Domo](https://domo.com)** | Cloud business intelligence and data integration platform featuring 1,000+ connectors to unify HRIS, ATS, and survey data into executive workforce scorecards. | ~$30,000/yr starting annual contract (credit-consumption model with unlimited user seats) | **30-day free trial:** Full hands-on access to core data integration, visualization, and AI workflows; no credit card required. No permanent free tier for new sign-ups. |
+| **[Mode (by ThoughtSpot)](https://mode.com)** | Collaborative SQL, Python, R, and visual BI workspace favored by People Analytics teams for deep statistical retention modeling and interactive workforce reports. | ~$6,000/yr estimated starting price for paid professional packages | **Free forever (Studio plan):** Up to 3 users with basic features, private DB connections, and query caps. **14-day free trial** for paid Pro/Business tiers. |
+| **[Metabase Cloud](https://metabase.com)** | Hosted self-service business intelligence platform allowing HR and department leads to ask questions of workforce databases, build custom dashboards, and schedule Slack/email digests. | $100/mo (Starter plan, ~$90/mo billed annually; includes 5 users) | **14-day free trial** for Starter and Pro cloud tiers. *(No permanent free cloud tier; self-hosted Open Source edition is free forever).* |
 
 
 
